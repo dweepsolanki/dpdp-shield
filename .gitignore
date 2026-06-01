@@ -1,0 +1,32 @@
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Python Cache
+pycache/
+.pyc
+
+# macOS
+.DS_Store
+._
+__MACOSX/
+
+# IDE
+.vscode/
+
+# Logs
+*.log
+
+# Streamlit
+.streamlit/
+
+# Environment Files
+.env
+
+# Generated / Backup Files
+*.csv.bak
+
+# Temporary Files
+*.tmp
+*.temp

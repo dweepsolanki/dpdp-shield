@@ -1,0 +1,6 @@
+customer_id,transaction_type,amount,consent_status,data_accessed_by,timestamp
+CUST001,LoanProcessing,50000,Yes,BranchUser,2026-01-21 10:15:00
+CUST002,AccountStatement,0,No,BranchUser,2026-01-21 10:20:00
+CUST003,KYCUpdate,0,Yes,SystemService,2026-01-21 10:25:00
+CUST004,FundTransfer,12000,Yes,ThirdPartyService,2026-01-21 10:30:00
+CUST005,LoanProcessing,75000,No,BranchUser,2026-01-21 10:35:00
